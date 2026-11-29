@@ -182,5 +182,536 @@
     ],
     "correctIndex": 0,
     "explanation": "Video, audio, and animation change over time during playback and are classified as dynamic elements."
+  },
+  {
+    "id": 15,
+    "slide": "Slide 5: Elements of Multimedia - Text",
+    "question": "Which element is considered the most basic element of multimedia?",
+    "options": [
+      "Graphic",
+      "Text",
+      "Audio",
+      "Animation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Text is the most basic element of multimedia and serves as a broad term for anything that contains words to express a message."
+  },
+  {
+    "id": 16,
+    "slide": "Slide 5: Elements of Multimedia - Text",
+    "question": "In multimedia applications, what is the primary purpose of choosing effective words (keywords), and where is text commonly used?",
+    "options": [
+      "To convey the intended message to users; used in contents, menus, and navigational buttons",
+      "To replace dynamic video streams; used exclusively in background audio tracks",
+      "To compress raster graphics; used only in hardware driver interfaces",
+      "To synchronize frame rates; used strictly in analog television broadcasts"
+    ],
+    "correctIndex": 0,
+    "explanation": "A good choice of words (keywords) helps convey the intended message to users, and text is commonly used in contents, menus, and navigational buttons."
+  },
+  {
+    "id": 17,
+    "slide": "Slide 5: Elements of Multimedia - Text",
+    "question": "How is text categorized within the classification of multimedia elements, and how is it defined?",
+    "options": [
+      "As a dynamic element that changes continuously over time",
+      "As a static element representing a broad term for something that contains words to express something",
+      "As a hardware element required for optical storage",
+      "As an interactive delivery medium similar to cable television"
+    ],
+    "correctIndex": 1,
+    "explanation": "Text is classified as a static element of multimedia and is defined as a broad term for something that contains words to express something."
+  },{
+    "id": 18,
+    "slide": "Slide 6: Elements of Multimedia - Text Considerations",
+    "question": "Which three text-related factors must be considered to produce an effective multimedia program?",
+    "options": [
+      "The position of the text on the screen, length of the message, and legibility of the text",
+      "Font licensing cost, file compression ratio, and audio synchronization",
+      "Color depth, frame rate, and screen resolution",
+      "Storage medium capacity, network bandwidth, and CPU instruction sets"
+    ],
+    "correctIndex": 0,
+    "explanation": "Producing an effective multimedia program requires considering three key text factors: the position of the text on the screen, the length of the message, and the legibility of the text."
+  },
+  {
+    "id": 19,
+    "slide": "Slide 6: Elements of Multimedia - Text Considerations",
+    "question": "Which of the following is NOT one of the three primary text considerations for producing an effective multimedia program?",
+    "options": [
+      "Legibility of the text",
+      "Length of the message",
+      "Position of the text on the screen",
+      "Audio bitrate of the narration"
+    ],
+    "correctIndex": 3,
+    "explanation": "The three text considerations for an effective multimedia program are screen position, message length, and text legibility; audio bitrate relates to sound rather than text."
+  },
+  {
+    "id": 20,
+    "slide": "Slide 6: Elements of Multimedia - Text Considerations",
+    "question": "When designing text for a multimedia program, how do keyword selection and message presentation work together to communicate effectively?",
+    "options": [
+      "Selecting effective keywords conveys the intended message, while controlling message length, screen position, and legibility ensures users can easily read and understand it",
+      "Using long paragraphs of unformatted text eliminates the need for menus and navigational buttons",
+      "Placing text randomly on the screen improves user interactivity regardless of legibility",
+      "Converting all text into dynamic video streams removes the need to consider message length"
+    ],
+    "correctIndex": 0,
+    "explanation": "A good choice of keywords helps convey the intended message, while considering screen position, message length, and legibility ensures the text is presented effectively in a multimedia program."
+  },
+  {
+    "id": 21,
+    "slide": "Slide 7: Elements of Multimedia - Graphic",
+    "question": "How is a graphic defined in multimedia?",
+    "options": [
+      "A two-dimensional figure or illustration",
+      "A sequence of continuous frames synchronized with audio",
+      "The most basic multimedia element consisting solely of words",
+      "A three-dimensional physical storage medium"
+    ],
+    "correctIndex": 0,
+    "explanation": "A graphic is defined as a two-dimensional figure or illustration."
+  },
+  {
+    "id": 22,
+    "slide": "Slide 7: Elements of Multimedia - Graphic",
+    "question": "What are the two ways a graphic can be produced?",
+    "options": [
+      "Manually (such as by drawing, painting, or carving) or by computer graphics technology",
+      "Exclusively through optical scanning of printed newspapers and magazines",
+      "Only via analog-to-digital audio signal conversion",
+      "Solely through interactive cable television broadcasts"
+    ],
+    "correctIndex": 0,
+    "explanation": "Graphics can be created either manually (through drawing, painting, carving, etc.) or digitally using computer graphics technology."
+  },
+  {
+    "id": 23,
+    "slide": "Slide 7: Elements of Multimedia - Graphic",
+    "question": "What is the primary purpose of using graphics in multimedia, and what are common examples of them?",
+    "options": [
+      "To show more clearly what a particular piece of information is all about; examples include diagrams and pictures",
+      "To provide background music and voice narration; examples include speech and sound effects",
+      "To serve as navigational menus; examples include keywords and hyperlinked text",
+      "To store compressed video streams; examples include DVD-ROMs and digital channels"
+    ],
+    "correctIndex": 0,
+    "explanation": "Graphics are used in multimedia to illustrate and clarify what particular information is about, commonly taking the form of diagrams and pictures."
+  },
+  {
+    "id": 24,
+    "slide": "Slide 8: Elements of Multimedia - Types of Graphics",
+    "question": "What are the two types of graphics used in multimedia?",
+    "options": [
+      "Static graphics and dynamic graphics",
+      "Analog graphics and optical graphics",
+      "Bitmaps (paint graphics) and vector (draw graphics)",
+      "Manual graphics and printed graphics"
+    ],
+    "correctIndex": 2,
+    "explanation": "The two types of graphics used in multimedia are bitmaps (paint graphics) and vector (draw graphics)."
+  },
+  {
+    "id": 25,
+    "slide": "Slide 8: Elements of Multimedia - Types of Graphics",
+    "question": "What are bitmap images and how are they typically obtained?",
+    "options": [
+      "Geometric illustrations drawn exclusively by hand on paper",
+      "Graphics drawn directly on the computer using mathematical paths",
+      "Time-dependent sequences of animated frames",
+      "Real images that can be captured from devices such as cameras or scanners"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bitmap images (also known as paint graphics) are real images captured from devices such as cameras or scanners."
+  },
+  {
+    "id": 26,
+    "slide": "Slide 8: Elements of Multimedia - Types of Graphics",
+    "question": "How are vector graphics (draw graphics) distinguished from bitmap images?",
+    "options": [
+      "Vector graphics are captured using cameras or scanners, whereas bitmap images are drawn on the computer",
+      "Vector graphics are drawn on the computer, whereas bitmap images are real images captured from devices like cameras or scanners",
+      "Vector graphics are dynamic multimedia elements, whereas bitmap images are static elements",
+      "Vector graphics are produced manually by carving or painting, whereas bitmap images are produced by computer technology"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vector graphics (draw graphics) are drawn on the computer, in contrast to bitmap images (paint graphics), which are real images captured from devices such as cameras or scanners."
+  },
+  {
+    "id": 27,
+    "slide": "Slide 9: Elements of Multimedia - Audio",
+    "question": "How is audio produced and perceived?",
+    "options": [
+      "Produced by light refraction, as perceived by the sense of sight",
+      "Produced by digital pixel rendering, as perceived through static graphics",
+      "Produced by vibration, as perceived by the sense of hearing",
+      "Produced by frame sequencing, as perceived through continuous motion"
+    ],
+    "correctIndex": 2,
+    "explanation": "Audio is produced by vibration and is perceived by the sense of hearing."
+  },
+  {
+    "id": 28,
+    "slide": "Slide 9: Elements of Multimedia - Audio",
+    "question": "In multimedia, in what forms can audio appear, and how is it classified among the five main multimedia elements?",
+    "options": [
+      "Static text and diagrams; classified as a static element",
+      "Speech and sound effects; classified as a dynamic element",
+      "Bitmaps and vector drawings; classified as a static element",
+      "Speech and sound effects; classified as a static element"
+    ],
+    "correctIndex": 1,
+    "explanation": "In multimedia, audio can come in the form of speech and sound effects, and it is classified as one of the three dynamic elements (alongside video and animation)."
+  },
+  {
+    "id": 29,
+    "slide": "Slide 10: Elements of Multimedia - Types of Audio",
+    "question": "What are the two basic types of audio or sound, and which type is used in multimedia?",
+    "options": [
+      "Speech and sound effects; speech is used in multimedia",
+      "Analog audio and digital audio; digital audio is used in multimedia",
+      "Static audio and dynamic audio; static audio is used in multimedia",
+      "Bitmap audio and vector audio; vector audio is used in multimedia"
+    ],
+    "correctIndex": 1,
+    "explanation": "The two basic types of audio are analog audio and digital audio, and the sound used in multimedia is digital audio."
+  },
+  {
+    "id": 30,
+    "slide": "Slide 10: Elements of Multimedia - Types of Audio",
+    "question": "How do analog audio and digital audio differ from one another?",
+    "options": [
+      "Analog audio is the digital sampling of the actual sound, whereas digital audio is the original sound signal",
+      "Analog audio is produced exclusively by computer software, whereas digital audio is produced by physical vibration",
+      "Analog audio refers to the original sound signal, whereas digital audio refers to the digital sampling of the actual sound",
+      "Analog audio uses stepped discrete waves, whereas digital audio uses continuous smooth waves"
+    ],
+    "correctIndex": 2,
+    "explanation": "Analog audio refers to the original sound signal, while digital audio refers to the digital sampling of the actual sound."
+  },
+  {
+    "id": 31,
+    "slide": "Slide 10: Elements of Multimedia - Types of Audio",
+    "question": "How can a recorded analog audio file be converted into a digital audio file?",
+    "options": [
+      "By capturing it with a scanner",
+      "By using special audio editors such as Sound Forge",
+      "By converting it into vector graphics",
+      "By broadcasting it over cable television"
+    ],
+    "correctIndex": 1,
+    "explanation": "Analog audio files can be recorded and then converted into digital audio files using specialized audio editors like Sound Forge."
+  },
+  {
+    "id": 32,
+    "slide": "Slide 11: Elements of Multimedia - Animation",
+    "question": "How is animation defined in multimedia?",
+    "options": [
+      "A two-dimensional static figure captured using a digital camera or scanner",
+      "The digital sampling of an original sound wave perceived by hearing",
+      "The illusion of motion created by the consecutive display of images of static elements",
+      "A text-based navigational tool used to organize menu items"
+    ],
+    "correctIndex": 2,
+    "explanation": "Animation is defined as the illusion of motion produced by displaying a consecutive sequence of images of static elements."
+  },
+  {
+    "id": 33,
+    "slide": "Slide 11: Elements of Multimedia - Animation",
+    "question": "What is the primary purpose of using animation in multimedia applications?",
+    "options": [
+      "To replace text and graphics with uncompressed analog audio signals",
+      "To reduce the file size of high-resolution bitmap photographs",
+      "To convert vector drawings into physical hardware instructions",
+      "To further enhance and enrich the user's experience so they can better understand the information conveyed to them"
+    ],
+    "correctIndex": 3,
+    "explanation": "Animation is used in multimedia to enhance and enrich the user experience, helping users better understand the conveyed information."
+  },
+  {
+    "id": 34,
+    "slide": "Slide 11: Elements of Multimedia - Animation",
+    "question": "How is animation classified among the five main multimedia elements, and what does it rely on to create motion?",
+    "options": [
+      "It is a static element that relies on single high-resolution bitmap images",
+      "It is a dynamic element that relies on the consecutive display of images of static elements",
+      "It is a static element that relies on digital audio sampling",
+      "It is a dynamic element that relies on continuous analog sound waves"
+    ],
+    "correctIndex": 1,
+    "explanation": "Animation is classified as a dynamic multimedia element, and it generates the illusion of motion through the consecutive display of images of static elements."
+  },{
+    "id": 35,
+    "slide": "Slide 12: Elements of Multimedia - Types of Animation",
+    "question": "Into which two broad areas can digital animation be categorized?",
+    "options": [
+      "Static animation and dynamic animation",
+      "Analog animation and digital animation",
+      "2 Dimension (2D) and 3 Dimension (3D) animations",
+      "Bitmap animation and vector animation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Digital animation is categorized into two broad areas: 2 Dimension (2D) and 3 Dimension (3D) animations."
+  },
+  {
+    "id": 36,
+    "slide": "Slide 12: Elements of Multimedia - Types of Animation",
+    "question": "How is 2D animation defined?",
+    "options": [
+      "Creating movements to three-dimensional digital objects from photographs",
+      "Capturing real-world motion continuously using a digital video camera",
+      "Converting analog sound waves into discrete digital samples",
+      "Creating movements in basic objects that are put into various situations or positions and have movement on the screen"
+    ],
+    "correctIndex": 3,
+    "explanation": "2D animation refers to creating movements in basic objects placed into various situations or positions so they move on the screen."
+  },
+  {
+    "id": 37,
+    "slide": "Slide 12: Elements of Multimedia - Types of Animation",
+    "question": "How does 3D animation differ from 2D animation?",
+    "options": [
+      "3D animation creates movements to three-dimensional digital objects from photographs, whereas 2D animation creates movements in basic objects on the screen",
+      "3D animation is a static multimedia element, whereas 2D animation is a dynamic multimedia element",
+      "3D animation relies exclusively on text keywords, whereas 2D animation relies on sound effects",
+      "3D animation is produced manually by carving, whereas 2D animation is produced by scanners"
+    ],
+    "correctIndex": 0,
+    "explanation": "3D animation refers to creating movements to three-dimensional digital objects from photographs, whereas 2D animation creates movements in basic objects positioned on the screen."
+  },
+  {
+    "id": 38,
+    "slide": "Slide 13: Elements of Multimedia - Video",
+    "question": "How is video defined in multimedia?",
+    "options": [
+      "The illusion of motion created by the consecutive display of static drawings",
+      "The digital sampling of an original sound wave perceived by hearing",
+      "The technology of capturing, recording, processing, transmitting, and reconstructing moving pictures",
+      "A two-dimensional static figure produced manually or by computer graphics"
+    ],
+    "correctIndex": 2,
+    "explanation": "Video is defined as the technology of capturing, recording, processing, transmitting, and reconstructing moving pictures."
+  },
+  {
+    "id": 39,
+    "slide": "Slide 13: Elements of Multimedia - Video",
+    "question": "How does video differ from animation?",
+    "options": [
+      "Video is a static multimedia element, whereas animation is a dynamic multimedia element",
+      "Video leans more toward photorealistic image sequences and live recording compared to animation",
+      "Video requires minimal storage space, whereas animation takes a lot of storage space",
+      "Video is created exclusively by drawing basic objects on the screen, whereas animation requires live cameras"
+    ],
+    "correctIndex": 1,
+    "explanation": "Compared to animation, video is oriented more toward photorealistic image sequences and live recording."
+  },
+  {
+    "id": 40,
+    "slide": "Slide 13: Elements of Multimedia - Video",
+    "question": "What major practical constraint is associated with using video in a multimedia project?",
+    "options": [
+      "It cannot be transmitted or reconstructed digitally",
+      "It takes a lot of storage space, requiring careful planning before use",
+      "It cannot be combined with static elements like text or graphics",
+      "It is limited strictly to 2D object movement"
+    ],
+    "correctIndex": 1,
+    "explanation": "Video requires a large amount of storage space, so developers must plan carefully before incorporating it into a multimedia project."
+  },
+  {
+    "id": 41,
+    "slide": "Slide 14: History of Multimedia",
+    "question": "Which medium is considered perhaps the first mass communication medium in the history of multimedia, and which elements does it use?",
+    "options": [
+      "Television; uses video, audio, and animation",
+      "Radio; uses analog audio and speech",
+      "Motion pictures; uses sequential photographs and sound effects",
+      "Newspaper; uses text, graphics, and images"
+    ],
+    "correctIndex": 3,
+    "explanation": "The newspaper is considered perhaps the first mass communication medium, combining text, graphics, and images."
+  },
+  {
+    "id": 42,
+    "slide": "Slide 14: History of Multimedia",
+    "question": "When were motion pictures conceived, and what was their original purpose?",
+    "options": [
+      "In the 1830s, in order to observe motion too rapid for perception by the human eye",
+      "In the 1890s, in order to transmit audio signals wirelessly across Italy",
+      "In the 1920s, in order to broadcast live news to mass audiences",
+      "In the 1950s, in order to replace printed newspapers and magazines"
+    ],
+    "correctIndex": 0,
+    "explanation": "Motion pictures were conceived in the 1830s in order to observe motion too rapid for perception by the human eye."
+  },
+  {
+    "id": 43,
+    "slide": "Slide 15: History of Multimedia",
+    "question": "Who developed wireless radio transmission, and where and when did this milestone occur?",
+    "options": [
+      "Guglielmo Marconi in France in 1830",
+      "Guglielmo Marconi in Italy in 1895",
+      "Thomas Edison in the United States in 1895",
+      "Guglielmo Marconi in Germany in 1920"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wireless radio transmission was achieved by Guglielmo Marconi in Italy in 1895."
+  },
+  {
+    "id": 44,
+    "slide": "Slide 15: History of Multimedia",
+    "question": "How is television characterized in the history of multimedia?",
+    "options": [
+      "As the first mass communication medium using text and graphics",
+      "As a 19th-century technology conceived to observe rapid motion",
+      "As the new medium for the 20th century that established video as a commonly available medium and changed mass communications",
+      "As the earliest medium connecting digital computers with interactive software"
+    ],
+    "correctIndex": 2,
+    "explanation": "Television was the new medium for the 20th century, establishing video as a commonly available medium and transforming the world of mass communications."
+  },
+  {
+    "id": 45,
+    "slide": "Slides 14–15: History of Multimedia",
+    "question": "What is the correct chronological order of the historical milestones leading up to computer-based multimedia?",
+    "options": [
+      "Motion pictures → Newspaper → Television → Wireless radio transmission → Computers and multimedia",
+      "Newspaper → Wireless radio transmission → Motion pictures → Television → Computers and multimedia",
+      "Wireless radio transmission → Newspaper → Motion pictures → Computers and multimedia → Television",
+      "Newspaper → Motion pictures → Wireless radio transmission → Television → Computers and multimedia"
+    ],
+    "correctIndex": 3,
+    "explanation": "The historical progression moves from newspapers (first mass communication medium), to motion pictures (1830s), wireless radio transmission (1895), television (20th century), and finally the relatively recent connection between computers and ideas about multimedia."
+  },
+  {
+    "id": 46,
+    "slide": "Slide 16: Hypermedia and Multimedia",
+    "question": "How is a hypertext system meant to be read?",
+    "options": [
+      "Sequentially from the first page to the last without interruption",
+      "Nonlinearly, by following links that point to other parts of the document or to other documents",
+      "Exclusively through continuous audio narration and video playback",
+      "Strictly offline using printed newspaper and magazine layouts"
+    ],
+    "correctIndex": 1,
+    "explanation": "A hypertext system is designed to be read nonlinearly by following links that lead to other parts of the same document or to entirely different documents."
+  },
+  {
+    "id": 47,
+    "slide": "Slide 17: Hypermedia and Multimedia (cont.)",
+    "question": "How does hypermedia differ from hypertext?",
+    "options": [
+      "Hypermedia is strictly linear, whereas hypertext allows nonlinear navigation",
+      "Hypermedia is constrained exclusively to plain text, whereas hypertext supports video",
+      "Hypermedia is not constrained to be text-based and can include graphics, images, and continuous media such as sound and video",
+      "Hypermedia is used only for offline desktop documents, whereas hypertext is used exclusively on the World Wide Web"
+    ],
+    "correctIndex": 2,
+    "explanation": "Unlike hypertext, hypermedia is not constrained to text alone; it can incorporate other media types such as graphics, images, and continuous media like sound and video."
+  },
+  {
+    "id": 48,
+    "slide": "Slide 17: Hypermedia and Multimedia (cont.)",
+    "question": "What is cited as the best example of a hypermedia application?",
+    "options": [
+      "The World Wide Web (WWW)",
+      "A printed daily newspaper",
+      "An analog wireless radio broadcast",
+      "A standalone bitmap image editor"
+    ],
+    "correctIndex": 0,
+    "explanation": "The World Wide Web (WWW) is the best example of a hypermedia application because it connects text, graphics, images, sound, and video nonlinearly through links."
+  },
+  {
+    "id": 49,
+    "slide": "Slide 17: Hypermedia and Multimedia (cont.)",
+    "question": "According to the definition provided alongside hypermedia, what does multimedia mean?",
+    "options": [
+      "A system restricted solely to nonlinear links between text documents",
+      "The transmission of analog audio waves over wireless radio frequencies",
+      "The manual creation of two-dimensional drawings and paintings",
+      "That computer information can be represented through audio, graphics, images, video, and animation in addition to traditional media"
+    ],
+    "correctIndex": 3,
+    "explanation": "Multimedia means that computer information can be represented through audio, graphics, images, video, and animation in addition to traditional media."
+  },
+  {
+    "id": 50,
+    "slide": "Slides 16–17: Hypermedia and Multimedia",
+    "question": "What is the key distinction separating hypertext, multimedia, and hypermedia?",
+    "options": [
+      "Hypertext links text nonlinearly; multimedia combines multiple media types on a computer; hypermedia combines both by linking multiple media types (including sound and video) nonlinearly",
+      "Hypertext includes sound and video; multimedia is restricted strictly to linked text; hypermedia refers only to printed newspapers and magazines",
+      "Hypertext is used exclusively on the World Wide Web; multimedia cannot include graphics or animation; hypermedia is strictly linear without links",
+      "Hypertext and hypermedia are both strictly linear formats, whereas multimedia is the only format that uses nonlinear links"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hypertext provides nonlinear links solely between text; multimedia represents computer information using multiple media types (audio, graphics, images, video, animation) in addition to traditional media; hypermedia extends hypertext by linking non-text and continuous media (such as sound and video) nonlinearly."
+  },
+  {
+    "id": 51,
+    "slide": "Slide 18: Multimedia Project - Linear",
+    "question": "When is a multimedia project identified as Linear?",
+    "options": [
+      "When it is interactive and gives users full navigational control",
+      "When it is not interactive and the user has no control over the content being shown",
+      "When it combines text, graphics, audio, and video on the World Wide Web",
+      "When users can jump nonlinearly between different sections using hyperlinks"
+    ],
+    "correctIndex": 1,
+    "explanation": "A multimedia project is identified as linear when it is not interactive and the user has no control over the content being shown to them."
+  },
+  {
+    "id": 52,
+    "slide": "Slide 18: Multimedia Project - Linear",
+    "question": "Which of the following are examples of a Linear multimedia project?",
+    "options": [
+      "Games and courseware",
+      "Interactive CDs and websites",
+      "A movie and a non-interactive lecture or demo show",
+      "Hypertext documents and 3D video games"
+    ],
+    "correctIndex": 2,
+    "explanation": "A movie and a non-interactive lecture or demo show are linear multimedia projects because users watch them from start to finish without controlling the content."
+  },
+  {
+    "id": 53,
+    "slide": "Slide 19: Multimedia Project - Non-Linear",
+    "question": "Which characteristics identify a multimedia project as Non-Linear?",
+    "options": [
+      "It is non-interactive, plays sequentially, and restricts user input",
+      "It is limited strictly to static elements such as text and bitmap graphics",
+      "It requires analog storage media and cannot be delivered electronically",
+      "It is interactive, gives users control over the content being shown, and provides navigational control"
+    ],
+    "correctIndex": 3,
+    "explanation": "A multimedia project is identified as non-linear when it is interactive, allows users to control the content shown to them, and gives them navigational control."
+  },
+  {
+    "id": 54,
+    "slide": "Slide 19: Multimedia Project - Non-Linear",
+    "question": "Which set contains examples of Non-Linear multimedia projects?",
+    "options": [
+      "Games, courseware, and interactive CDs",
+      "Movies, non-interactive lectures, and demo shows",
+      "Printed newspapers, wireless radio broadcasts, and cinema films",
+      "Linear demo shows and uneditable video recordings"
+    ],
+    "correctIndex": 0,
+    "explanation": "Games, courseware, and interactive CDs are non-linear multimedia projects because they provide interactivity and navigational control to the user."
+  },
+  {
+    "id": 55,
+    "slide": "Slides 18–19: Multimedia Project - Linear vs. Non-Linear",
+    "question": "What is the fundamental difference between a Linear and a Non-Linear multimedia project?",
+    "options": [
+      "Linear projects use only static elements, whereas non-linear projects use only dynamic elements",
+      "Linear projects are not interactive and give users no control over the content, whereas non-linear projects are interactive and give users control over content and navigation",
+      "Linear projects are delivered exclusively over the Internet, whereas non-linear projects are stored only on physical discs",
+      "Linear projects give users navigational control, whereas non-linear projects prevent users from controlling the content"
+    ],
+    "correctIndex": 1,
+    "explanation": "The core distinction lies in interactivity and user control: linear multimedia projects are non-interactive with no user control over content, whereas non-linear multimedia projects are interactive and provide users with both content and navigational control."
   }
 ]
