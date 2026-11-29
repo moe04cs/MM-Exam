@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multimedia Course Practice Quiz</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-slate-100 text-slate-900 min-h-screen antialiased">
+    <!-- Sticky Top Header -->
+    <header
+      class="sticky top-0 z-10 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm"
+    >
+      <div
+        class="max-w-3xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-4"
+      >
+        <div>
+          <h1 class="text-lg font-bold tracking-tight text-slate-900">
+            Multimedia Practice Quiz
+          </h1>
+          <p class="text-xs text-slate-500">
+            Select an option to lock in your answer and view feedback.
+          </p>
+        </div>
+        <div class="flex items-center gap-3 text-sm font-semibold">
+          <div
+            class="px-3 py-1.5 rounded-md bg-slate-100 border border-slate-200 text-slate-700"
+          >
+            Answered:
+            <span id="answered-count" class="text-slate-900">0</span> /
+            <span id="total-count" class="text-slate-900">0</span>
+          </div>
+          <div class="px-3 py-1.5 rounded-md bg-slate-900 text-white">
+            Score: <span id="score-count">0</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-3xl mx-auto px-4 py-8">
+      <div
+        id="error-banner"
+        class="hidden mb-6 p-4 rounded-lg bg-red-50 border border-red-200 text-red-800 text-sm"
+      ></div>
+
+      <!-- Questions Stack -->
+      <div id="quiz-container" class="space-y-6"></div>
+
+      <!-- Footer / Reset Control -->
+      <div
+        id="footer-controls"
+        class="mt-10 pt-6 border-t border-slate-200 flex items-center justify-between hidden"
+      >
+        <p class="text-sm text-slate-500">
+          Finished reviewing? Reset to clear all selections and reshuffle
+          answers if desired.
+        </p>
+        <button
+          id="reset-btn"
+          type="button"
+          class="px-5 py-2.5 rounded-lg bg-slate-900 text-white text-sm font-medium hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-slate-400 transition"
+        >
+          Reset Quiz
+        </button>
+      </div>
+    </main>
+
+    <script>
+      let questionsData = [];
+      let answeredCount = 0;
+      let scoreCount = 0;
+
+      const quizContainer = document.getElementById("quiz-container");
+      const answeredEl = document.getElementById("answered-count");
+      const totalEl = document.getElementById("total-count");
+      const scoreEl = document.getElementById("score-count");
+      const errorBanner = document.getElementById("error-banner");
+      const footerControls = document.getElementById("footer-controls");
+      const resetBtn = document.getElementById("reset-btn");
+
+      async function loadQuiz() {
+        try {
+          const response = await fetch("questions.json", { cache: "no-store" });
+          if (!response.ok) {
+            throw new Error(
+              `HTTP ${response.status}: Unable to load questions.json`,
+            );
+          }
+          questionsData = await response.json();
+          renderQuiz();
+        } catch (err) {
+          errorBanner.textContent = `Error loading quiz data: ${err.message}. Make sure questions.json is in the same directory and served over HTTP (e.g., Live Server).`;
+          errorBanner.classList.remove("hidden");
+        }
+      }
+
+      function updateHeader() {
+        answeredEl.textContent = answeredCount;
+        totalEl.textContent = questionsData.length;
+        scoreEl.textContent = scoreCount;
+      }
+
+      function renderQuiz() {
+        answeredCount = 0;
+        scoreCount = 0;
+        quizContainer.innerHTML = "";
+        updateHeader();
+
+        if (!Array.isArray(questionsData) || questionsData.length === 0) {
+          quizContainer.innerHTML =
+            '<div class="bg-white p-6 rounded-xl border border-slate-200 text-slate-600 text-sm">No questions found in questions.json.</div>';
+          footerControls.classList.add("hidden");
+          return;
+        }
+
+        footerControls.classList.remove("hidden");
+
+        questionsData.forEach((item, qIndex) => {
+          const card = document.createElement("section");
+          card.className =
+            "bg-white rounded-xl border border-slate-200 p-6 shadow-sm";
+
+          // Meta / Slide Tag Row
+          const metaRow = document.createElement("div");
+          metaRow.className = "flex items-center justify-between gap-2 mb-3";
+
+          const qNumber = document.createElement("span");
+          qNumber.className =
+            "text-xs font-bold uppercase tracking-wider text-slate-400";
+          qNumber.textContent = `Question ${qIndex + 1}`;
+          metaRow.appendChild(qNumber);
+
+          if (item.slide || item.tag) {
+            const badge = document.createElement("span");
+            badge.className =
+              "text-xs font-medium px-2.5 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200";
+            badge.textContent = [item.slide, item.tag]
+              .filter(Boolean)
+              .join(" • ");
+            metaRow.appendChild(badge);
+          }
+
+          card.appendChild(metaRow);
+
+          // Question Prompt
+          const prompt = document.createElement("h2");
+          prompt.className =
+            "text-base font-semibold text-slate-900 leading-relaxed mb-4";
+          prompt.textContent = item.question;
+          card.appendChild(prompt);
+
+          // Options List
+          const optionsWrapper = document.createElement("div");
+          optionsWrapper.className = "space-y-2.5";
+
+          // Feedback Box (Hidden initially)
+          const feedbackBox = document.createElement("div");
+          feedbackBox.className =
+            "hidden mt-4 p-4 rounded-lg bg-red-50 border border-red-200 text-sm text-red-900 leading-relaxed";
+
+          const optionButtons = [];
+
+          item.options.forEach((optionText, optIndex) => {
+            const btn = document.createElement("button");
+            btn.type = "button";
+            btn.className =
+              "w-full text-left px-4 py-3 rounded-lg border border-slate-200 bg-white text-slate-800 text-sm font-medium hover:bg-slate-50 hover:border-slate-300 transition flex items-start gap-3";
+
+            const letter = document.createElement("span");
+            letter.className =
+              "shrink-0 w-6 h-6 rounded-full border border-slate-300 text-xs font-bold flex items-center justify-center text-slate-600 mt-0.5";
+            letter.textContent = String.fromCharCode(65 + optIndex);
+
+            const label = document.createElement("span");
+            label.className = "leading-relaxed";
+            label.textContent = optionText;
+
+            btn.appendChild(letter);
+            btn.appendChild(label);
+
+            btn.addEventListener("click", () => {
+              handleAnswer(optIndex, item, optionButtons, feedbackBox);
+            });
+
+            optionButtons.push({ btn, letter });
+            optionsWrapper.appendChild(btn);
+          });
+
+          card.appendChild(optionsWrapper);
+          card.appendChild(feedbackBox);
+          quizContainer.appendChild(card);
+        });
+      }
+
+      function handleAnswer(selectedIndex, item, optionButtons, feedbackBox) {
+        // Lock all buttons in this question immediately
+        optionButtons.forEach(({ btn }) => {
+          btn.disabled = true;
+          btn.classList.remove("hover:bg-slate-50", "hover:border-slate-300");
+          btn.classList.add("cursor-default");
+        });
+
+        answeredCount += 1;
+        const isCorrect = selectedIndex === item.correctIndex;
+
+        if (isCorrect) {
+          scoreCount += 1;
+          const { btn, letter } = optionButtons[selectedIndex];
+          btn.classList.remove(
+            "border-slate-200",
+            "bg-white",
+            "text-slate-800",
+          );
+          btn.classList.add(
+            "border-emerald-600",
+            "bg-emerald-50",
+            "text-emerald-950",
+          );
+          letter.classList.remove("border-slate-300", "text-slate-600");
+          letter.classList.add(
+            "border-emerald-600",
+            "bg-emerald-600",
+            "text-white",
+          );
+        } else {
+          // Highlight user's wrong choice in red
+          const selectedObj = optionButtons[selectedIndex];
+          selectedObj.btn.classList.remove(
+            "border-slate-200",
+            "bg-white",
+            "text-slate-800",
+          );
+          selectedObj.btn.classList.add(
+            "border-red-600",
+            "bg-red-50",
+            "text-red-950",
+          );
+          selectedObj.letter.classList.remove(
+            "border-slate-300",
+            "text-slate-600",
+          );
+          selectedObj.letter.classList.add(
+            "border-red-600",
+            "bg-red-600",
+            "text-white",
+          );
+
+          // Highlight right choice in green
+          const correctObj = optionButtons[item.correctIndex];
+          correctObj.btn.classList.remove(
+            "border-slate-200",
+            "bg-white",
+            "text-slate-800",
+          );
+          correctObj.btn.classList.add(
+            "border-emerald-600",
+            "bg-emerald-50",
+            "text-emerald-950",
+          );
+          correctObj.letter.classList.remove(
+            "border-slate-300",
+            "text-slate-600",
+          );
+          correctObj.letter.classList.add(
+            "border-emerald-600",
+            "bg-emerald-600",
+            "text-white",
+          );
+
+          // Show feedback box
+          const correctText = item.options[item.correctIndex];
+          const explanationText = item.explanation
+            ? ` ${item.explanation}`
+            : "";
+          feedbackBox.textContent = `Wrong. The correct answer is: "${correctText}".${explanationText}`;
+          feedbackBox.classList.remove("hidden");
+        }
+
+        updateHeader();
+      }
+
+      resetBtn.addEventListener("click", () => {
+        renderQuiz();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      loadQuiz();
+    </script>
+  </body>
+</html>

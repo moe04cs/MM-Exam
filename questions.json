@@ -1,0 +1,186 @@
+[
+  {
+    "id": 1,
+    "slide": "Slide 1: Introduction",
+    "question": "From the perspective of a PC vendor, how is \"multimedia\" primarily defined?",
+    "options": [
+      "Software applications that integrate text, graphics, video, speech, and user interactivity",
+      "Hardware configurations featuring sound capability, a DVD-ROM drive, and microprocessors supporting extra multimedia instructions",
+      "Interactive cable television networks delivering hundreds of digital channels over high-speed Internet",
+      "Real-time compression algorithms used to stream audio and video over low-bandwidth networks"
+    ],
+    "correctIndex": 1,
+    "explanation": "A PC vendor views multimedia in terms of physical hardware components, such as sound cards, optical drives, and specialized CPU instruction sets."
+  },
+  {
+    "id": 2,
+    "slide": "Slide 1: Introduction",
+    "question": "Which viewpoint defines multimedia as applications utilizing multiple modalities—including text, images, graphics, animation, video, sound (including speech), and interactivity?",
+    "options": [
+      "A consumer entertainment vendor",
+      "A PC hardware vendor",
+      "A Computer Science (CS) student",
+      "A telecommunications network provider"
+    ],
+    "correctIndex": 2,
+    "explanation": "From a Computer Science perspective, multimedia centers on software applications combining multiple sensory modalities and user interactivity rather than specific hardware or broadcast delivery systems."
+  },
+  {
+    "id": 3,
+    "slide": "Slide 1: Introduction",
+    "question": "How does a consumer entertainment vendor typically characterize multimedia?",
+    "options": [
+      "A desktop computer equipped with dedicated audio hardware and an optical drive",
+      "Interactive cable TV with hundreds of digital channels or a cable TV-like service delivered over high-speed Internet",
+      "Object-oriented programming frameworks for rendering 2D vector graphics and animations",
+      "Digital signal processing (DSP) chips designed specifically for speech synthesis"
+    ],
+    "correctIndex": 1,
+    "explanation": "Consumer entertainment vendors focus on content distribution and broadcast-style services such as interactive digital cable TV and IPTV over broadband connections."
+  },
+  {
+    "id": 4,
+    "slide": "Slide 1: Introduction",
+    "tag": "[Scenario / Applied]",
+    "question": "A hardware manufacturer releases a marketing brochure highlighting a new workstation's built-in stereo speakers, Blu-ray/DVD drive, and a processor with dedicated vector multimedia extensions. Which viewpoint of multimedia does this marketing strategy reflect?",
+    "options": [
+      "The Computer Science viewpoint",
+      "The consumer entertainment vendor viewpoint",
+      "The PC vendor viewpoint",
+      "The content creator viewpoint"
+    ],
+    "correctIndex": 2,
+    "explanation": "Emphasizing physical audio/optical hardware and microprocessor instruction extensions directly aligns with the PC vendor's hardware-centric definition of multimedia."
+  },
+  {
+    "id": 5,
+    "slide": "Slide 1: Introduction",
+    "tag": "[Scenario / Applied]",
+    "question": "A telecommunications company launches an on-demand streaming box that lets subscribers browse hundreds of live digital channels and interact with broadcasts over fiber-optic Internet. Meanwhile, a software engineering team builds an educational app combining voice narration, interactive diagrams, and text quizzes. Which pairing accurately matches each group's perspective on multimedia?",
+    "options": [
+      "Telecom company: PC vendor; Software team: Consumer entertainment vendor",
+      "Telecom company: Consumer entertainment vendor; Software team: Computer Science perspective",
+      "Telecom company: Computer Science perspective; Software team: PC vendor",
+      "Both groups represent the PC vendor perspective because both rely on digital hardware"
+    ],
+    "correctIndex": 1,
+    "explanation": "Delivering interactive digital channels over high-speed Internet reflects the consumer entertainment vendor view, while developing interactive multi-modal software reflects the Computer Science view."
+  },
+  {
+    "id": 6,
+    "slide": "Slide 2: What is Multimedia?",
+    "question": "What are the two root words from which the term \"multimedia\" is derived, and what do they mean?",
+    "options": [
+      "\"Multi\" (many, multiple) and \"Media\" (tools used to represent things, delivery mediums, or information presentation tools)",
+      "\"Multi\" (digital) and \"Media\" (hardware components)",
+      "\"Multi\" (interactive) and \"Media\" (cable television networks)",
+      "\"Multi\" (compressed) and \"Media\" (analog signals)"
+    ],
+    "correctIndex": 0,
+    "explanation": "\"Multi\" means many or multiple, and \"Media\" refers to tools used to represent things, delivery mediums for mass communication, or distribution and information presentation tools."
+  },
+  {
+    "id": 7,
+    "slide": "Slide 2: What is Multimedia?",
+    "question": "Which of the following are examples of mass communication delivery mediums mentioned under \"Media\"?",
+    "options": [
+      "Text, graphic, and voice",
+      "Newspaper, magazine, and TV",
+      "Images and music",
+      "DVD-ROM drives and microprocessors"
+    ],
+    "correctIndex": 1,
+    "explanation": "Newspaper, magazine, and TV are listed as examples of mass communication delivery mediums."
+  },
+  {
+    "id": 8,
+    "slide": "Slide 2: What is Multimedia?",
+    "question": "Which of the following are examples of distribution and information presentation tools mentioned under \"Media\"?",
+    "options": [
+      "Newspaper, magazine, and TV",
+      "Cable TV and high-speed Internet",
+      "Text, graphic, voice, images, and music",
+      "Sound cards and DVD-ROM drives"
+    ],
+    "correctIndex": 2,
+    "explanation": "Text, graphic, voice, images, and music are listed as examples of distribution and information presentation tools."
+  },
+  {
+    "id": 9,
+    "slide": "Slide 3: Definition of Multimedia",
+    "question": "What is the formal definition of multimedia?",
+    "options": [
+      "A combination of text, graphic, sound, animation, and video delivered interactively to the user by electronic or digitally manipulated means",
+      "Any printed newspaper, magazine, or television broadcast that delivers news to a mass audience",
+      "A collection of physical hardware components such as DVD-ROM drives, sound cards, and microprocessors",
+      "A single static medium stored exclusively in uncompressed analog format"
+    ],
+    "correctIndex": 0,
+    "explanation": "Multimedia is defined as a combination of text, graphic, sound, animation, and video delivered interactively to the user via electronic or digitally manipulated means."
+  },
+  {
+    "id": 10,
+    "slide": "Slide 3: Definition of Multimedia",
+    "question": "Which set lists the five main elements of multimedia?",
+    "options": [
+      "Text, audio, video, graphic, and animation",
+      "Newspaper, magazine, TV, radio, and Internet",
+      "Sound card, DVD-ROM, CPU, monitor, and keyboard",
+      "Text, images, cable TV, voice, and hardware"
+    ],
+    "correctIndex": 0,
+    "explanation": "The five core elements of multimedia are text, audio, video, graphic, and animation."
+  },
+  {
+    "id": 11,
+    "slide": "Slide 3: Definition of Multimedia",
+    "question": "In addition to combining multiple media elements, how must multimedia be delivered to the user?",
+    "options": [
+      "Interactively and by electronic or digitally manipulated means",
+      "Over cable television and printed in magazines",
+      "Stored on a DVD-ROM and played sequentially without user control",
+      "Strictly offline without digital manipulation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Multimedia requires the combined elements to be delivered interactively to the user through electronic or digitally manipulated means."
+  },
+  {
+    "id": 12,
+    "slide": "Slide 4: Elements of Multimedia",
+    "question": "Into which two main categories are the five elements of multimedia classified?",
+    "options": [
+      "Static elements and dynamic elements",
+      "Analog elements and digital elements",
+      "Hardware elements and software elements",
+      "Linear elements and non-linear elements"
+    ],
+    "correctIndex": 0,
+    "explanation": "The five main elements of multimedia are divided into static elements and dynamic elements."
+  },
+  {
+    "id": 13,
+    "slide": "Slide 4: Elements of Multimedia",
+    "question": "Which multimedia elements are classified as static elements?",
+    "options": [
+      "Text and graphics",
+      "Video and audio",
+      "Audio and animation",
+      "Video, audio, and animation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Text and graphics do not change over time and are classified as static elements."
+  },
+  {
+    "id": 14,
+    "slide": "Slide 4: Elements of Multimedia",
+    "question": "Which multimedia elements are classified as dynamic elements?",
+    "options": [
+      "Video, audio, and animation",
+      "Text and graphics",
+      "Graphics, video, and audio",
+      "Text, audio, and animation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Video, audio, and animation change over time during playback and are classified as dynamic elements."
+  }
+]
