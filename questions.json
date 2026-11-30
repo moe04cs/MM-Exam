@@ -713,5 +713,525 @@
     ],
     "correctIndex": 1,
     "explanation": "The core distinction lies in interactivity and user control: linear multimedia projects are non-interactive with no user control over content, whereas non-linear multimedia projects are interactive and provide users with both content and navigational control."
+  },
+  {
+    "id": 56,
+    "slide": "Slide 20: Authoring Tools",
+    "question": "What is the primary purpose of authoring tools in multimedia development?",
+    "options": [
+      "To convert analog sound waves into discrete digital audio samples",
+      "To merge multimedia elements (text, audio, graphic, animation, video) into a project",
+      "To capture real-world photographs using scanners and digital cameras",
+      "To broadcast wireless radio signals across long distances"
+    ],
+    "correctIndex": 1,
+    "explanation": "Authoring tools are used to combine and merge the five multimedia elements—text, audio, graphic, animation, and video—into a unified project."
+  },
+  {
+    "id": 57,
+    "slide": "Slide 20: Authoring Tools",
+    "question": "In addition to merging media elements into a project, what else are authoring tools designed to do?",
+    "options": [
+      "Restrict multimedia projects strictly to linear, non-interactive playback",
+      "Replace computer graphics technology with manual drawing and carving",
+      "Manage individual multimedia elements and provide user interaction (if required)",
+      "Compress large video files into static bitmap images"
+    ],
+    "correctIndex": 2,
+    "explanation": "Authoring tools are designed to manage individual multimedia elements and provide user interaction whenever the project requires it."
+  },
+  {
+    "id": 58,
+    "slide": "Slide 21: Importance of Multimedia - Overview",
+    "question": "Which five fields are listed as examples where multimedia can be of use?",
+    "options": [
+      "Manufacturing, Agriculture, Banking, Healthcare, and Defense",
+      "Business, Education, Entertainment, Home, and Public Places",
+      "Journalism, Telephony, Printing, Radio, and Cinema",
+      "Hardware Engineering, Networking, Cloud Storage, Security, and AI"
+    ],
+    "correctIndex": 1,
+    "explanation": "The five fields highlighted as examples of where multimedia is used are Business, Education, Entertainment, Home, and Public Places."
+  },
+  {
+    "id": 59,
+    "slide": "Slide 22: Importance of Multimedia - Business",
+    "question": "Which of the following is a Business use and application of multimedia?",
+    "options": [
+      "Courseware and simulations",
+      "Video on demand (online)",
+      "Sales/marketing presentations, trade show production, staff training applications, and company kiosks",
+      "Smart cards and public security terminals"
+    ],
+    "correctIndex": 2,
+    "explanation": "In Business, multimedia is applied in sales/marketing presentations, trade show production, staff training applications, and company kiosks."
+  },
+  {
+    "id": 60,
+    "slide": "Slide 23: Importance of Multimedia - Education",
+    "question": "Which set lists the Education uses and applications of multimedia?",
+    "options": [
+      "Trade show production, company kiosks, and sales presentations",
+      "Leisure games, movies, and online video on demand",
+      "Information kiosks, smart cards, and security systems",
+      "Courseware/simulations, e-learning/distance learning, and information searching"
+    ],
+    "correctIndex": 3,
+    "explanation": "In Education, multimedia is used for courseware/simulations, e-learning/distance learning, and information searching."
+  },
+  {
+    "id": 61,
+    "slide": "Slide 24: Importance of Multimedia - Entertainment",
+    "question": "Which of the following belong to the Entertainment applications of multimedia?",
+    "options": [
+      "Games (leisure/educational), movies, and online video on demand",
+      "Staff training applications and trade show production",
+      "E-learning, distance learning, and courseware simulations",
+      "Smart cards, security, and public information kiosks"
+    ],
+    "correctIndex": 0,
+    "explanation": "Entertainment uses and applications of multimedia include games (both leisure and educational), movies, and online video on demand."
+  },
+  {
+    "id": 62,
+    "slide": "Slide 25: Importance of Multimedia - Public Places",
+    "question": "What are the uses and applications of multimedia in Public Places?",
+    "options": [
+      "Sales/marketing presentations and staff training applications",
+      "Information kiosks, smart cards, and security",
+      "Courseware/simulations and information searching",
+      "Movies and online video on demand"
+    ],
+    "correctIndex": 1,
+    "explanation": "In Public Places, multimedia is utilized in information kiosks, smart cards, and security applications."
+  },
+  {
+    "id": 63,
+    "slide": "Chapter 2: Types of Images",
+    "question": "What are the three main types of images?",
+    "options": [
+      "Bitmap, Vector, and 3D",
+      "Monochrome, Gray Scale, and Color",
+      "Static, Dynamic, and Animated",
+      "Analog, Digital, and Hypermedia"
+    ],
+    "correctIndex": 1,
+    "explanation": "Images are categorized into three primary types: Monochrome, Gray Scale, and Color."
+  },
+  {
+    "id": 64,
+    "slide": "Chapter 2: Monochrome Image",
+    "question": "How is a Monochrome image represented in terms of bit depth and pixel values?",
+    "options": [
+      "It is a 1-Bit (Binary) image where each pixel is stored as a single bit: 0 (black) or 1 (white)",
+      "It is an 8-Bit image where each pixel stores a gray value between 0 and 255",
+      "It is a 24-Bit image where each pixel is stored using three separate bytes",
+      "It is a 1-Byte image where 0 represents white and 1 represents black"
+    ],
+    "correctIndex": 0,
+    "explanation": "A monochrome image is a 1-bit (binary) image in which each pixel is stored as a single bit, representing either 0 (black) or 1 (white)."
+  },
+  {
+    "id": 65,
+    "slide": "Chapter 2: Monochrome Image",
+    "question": "How much storage space (in kilobytes) does a 640 x 480 monochrome image require, and how is it calculated?",
+    "options": [
+      "300 KB, calculated by (640 x 480) / 1024",
+      "37.5 KB, calculated by (640 x 480 x 1) / (1024 x 8)",
+      "307.2 KB, calculated by (640 x 480) / 1000",
+      "75 KB, calculated by (640 x 480 x 2) / (1024 x 8)"
+    ],
+    "correctIndex": 1,
+    "explanation": "A 640 x 480 monochrome image has 307,200 pixels at 1 bit per pixel. Dividing 307,200 bits by (1024 x 8) converts bits to kilobytes, yielding 37.5 KB."
+  },
+  {
+    "id": 66,
+    "slide": "Chapter 2: Grayscale (8-bit Gray-level Image)",
+    "question": "How does an 8-bit Grayscale (intensity) image represent pixel values?",
+    "options": [
+      "Each pixel is stored as a single bit (0 or 1)",
+      "Each pixel is represented by 3 bytes with values from 0 to 1024",
+      "Each pixel is represented by a single byte with a gray-value between 0 and 255 (e.g., 10 for dark, 230 for bright)",
+      "Each pixel stores only pure black (0) or pure white (255) with no intermediate shades"
+    ],
+    "correctIndex": 2,
+    "explanation": "An 8-bit grayscale (intensity) image uses a single byte (8 bits) per pixel to represent gray-values ranging from 0 to 255, where lower numbers like 10 represent dark pixels and higher numbers like 230 represent bright pixels."
+  },
+  {
+    "id": 67,
+    "slide": "Chapter 2: 8-bit Gray-level Images",
+    "question": "What is the difference between a Bitmap and Image Resolution?",
+    "options": [
+      "A bitmap is the hardware card used to display images, whereas image resolution is the file size in kilobytes",
+      "A bitmap is the number of pixels in an image, whereas image resolution is the two-dimensional array of pixel values",
+      "A bitmap is the two-dimensional array of pixel values representing graphics/image data, whereas image resolution refers to the number of pixels in a digital image",
+      "A bitmap applies only to 1-bit monochrome images, whereas image resolution applies only to 8-bit grayscale images"
+    ],
+    "correctIndex": 2,
+    "explanation": "A bitmap is the two-dimensional array of pixel values that represents the graphics/image data, while image resolution refers to the total number of pixels in a digital image (where higher resolution always yields better quality)."
+  },
+  {
+    "id": 68,
+    "slide": "Chapter 2: 8-bit Gray-level Images",
+    "question": "What is a Frame buffer, and what happens if the video card does not have enough memory to match the desired image resolution?",
+    "options": [
+      "It is software that compresses bitmaps; if memory is low, the image is converted to 1-bit monochrome",
+      "It is hardware (a video/graphics card) used to store a bitmap; if enough video card memory is not available, the data has to be shifted around in RAM for display",
+      "It is a type of optical storage; if memory is low, the frame rate drops to zero",
+      "It is the two-dimensional pixel array; if memory is low, the video card resolution must permanently match the image resolution"
+    ],
+    "correctIndex": 1,
+    "explanation": "A frame buffer is hardware (specifically a video/graphics card) used to store a bitmap. While the video card's resolution does not have to match the desired image resolution, insufficient video card memory requires data to be shifted around in RAM for display."
+  },
+  {
+    "id": 69,
+    "slide": "Chapter 2: Image Histograms",
+    "question": "In an image histogram, what do the left side (near 0 or 0.0) and the right side (near 255 or 1.0) of the horizontal axis represent?",
+    "options": [
+      "The left side represents bright/white pixels, and the right side represents dark/black pixels",
+      "The left side represents dark/black pixels (intensity 0), and the right side represents bright/white pixels (intensity 255)",
+      "The left side represents image width, and the right side represents image height",
+      "The left side represents low-contrast pixels, and the right side represents high-contrast pixels"
+    ],
+    "correctIndex": 1,
+    "explanation": "In a grayscale histogram, the horizontal axis maps pixel intensity from 0 (pure black) on the far left to 255 (pure white) on the far right (often normalized from 0.0 to 1.0)."
+  },
+  {
+    "id": 70,
+    "slide": "Chapter 2: Image Histograms - Dark vs. Bright",
+    "question": "Where are the pixel values concentrated in the histogram of a Dark (black) image versus a Bright (white) image?",
+    "options": [
+      "A dark image has values clustered on the right side, whereas a bright image has values clustered on the left side",
+      "A dark image has values clustered in the narrow middle, whereas a bright image has values spread evenly across both sides",
+      "A dark image has values concentrated on the left side (toward 0), whereas a bright image has values concentrated on the right side (toward 1.0 / 255)",
+      "Both dark and bright images have identical histograms concentrated strictly at 0.5"
+    ],
+    "correctIndex": 2,
+    "explanation": "A dark image consists mostly of low-intensity pixels, concentrating its histogram bars on the left side; a bright image consists mostly of high-intensity pixels, concentrating its bars on the right side."
+  },
+  {
+    "id": 71,
+    "slide": "Chapter 2: Image Histograms - Low Contrast",
+    "question": "How does the histogram of a Low-contrast image appear?",
+    "options": [
+      "The pixel values are tightly clustered in a narrow region in the middle of the intensity scale, lacking both deep blacks and bright whites",
+      "The pixel values are evenly spread across the entire intensity range from 0 to 255",
+      "The pixel values are split exclusively between the far-left edge (0) and the far-right edge (255)",
+      "The histogram shows zero bars in the middle and maximum bars at 0.0"
+    ],
+    "correctIndex": 0,
+    "explanation": "A low-contrast image appears washed out or uniformly gray because its pixel intensities are compressed into a narrow band in the middle of the histogram, using neither the dark (left) nor bright (right) extremes."
+  },
+  {
+    "id": 72,
+    "slide": "Chapter 2: Image Histograms - High Contrast",
+    "question": "What characterizes the histogram of a High-contrast image?",
+    "options": [
+      "All bars are piled exclusively at 0.0 on the far left",
+      "All bars are compressed into a narrow spike in the middle around 0.4–0.5",
+      "All bars are concentrated exclusively above 0.8 on the far right",
+      "The histogram spans both dark (left) and bright (right) regions and is the most evenly spaced across the entire intensity range"
+    ],
+    "correctIndex": 3,
+    "explanation": "A high-contrast image utilizes the full dynamic range—covering both dark and bright tones—and therefore exhibits the most evenly spaced histogram across the entire horizontal axis."
+  },
+  {
+    "id": 73,
+    "slide": "Chapter 2: Grayscale Storage & Dithering",
+    "question": "How much storage space does a 640 x 480 grayscale image require, and what is the primary purpose of dithering when printing such an image?",
+    "options": [
+      "37.5 KB; dithering increases color bit depth for high-resolution LCD monitors",
+      "300 KB; dithering trades intensity resolution for spatial resolution to enable printing multi-level images on 2-level (1-bit) printers",
+      "640 KB; dithering converts analog radio waves into digital audio samples",
+      "150 KB; dithering removes all white pixels to save black printer ink"
+    ],
+    "correctIndex": 1,
+    "explanation": "A 640 x 480 grayscale image (307,200 pixels at 1 byte per pixel) requires 300 KB of storage. When printing, dithering trades intensity resolution for spatial resolution so multi-level grayscale images can be printed on 2-level (1-bit) printers."
+  },
+  {
+    "id": 74,
+    "slide": "Chapter 2: Dithering & Half-tone Printing",
+    "question": "How does dithering work, and what is half-tone printing?",
+    "options": [
+      "Dithering replaces each pixel with a larger pattern of dots (such as 2x2 or 4x4) where darker values use more filled dots; half-tone printing is an analog process using smaller or larger filled circles of black ink to represent shading (e.g., in newspapers)",
+      "Dithering compresses image resolution into a single bit; half-tone printing is a digital process that uses RGB color filters for glossy magazines",
+      "Dithering removes dark pixels to brighten low-contrast photos; half-tone printing is a 3D rendering method for video games",
+      "Dithering converts vector graphics into text; half-tone printing is a wireless transmission method for television signals"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dithering calculates dot patterns (e.g., 2x2 or 4x4 matrices) that fill in more densely for darker pixel values (0 to 255) to approximate analog half-tone printing, which uses varying sizes of filled black ink circles to create shading."
+  },
+  {
+    "id": 75,
+    "slide": "Chapter 2: Ordered vs. Non-ordered Dithering",
+    "question": "What are the two main types of dithering, and how do Ordered Dithering and Non-ordered Dithering differ visually?",
+    "options": [
+      "Ordered dithering uses circular dot distributions that closely resemble the original image, whereas non-ordered dithering arranges pixels in rigid square patterns with lower visual quality",
+      "Ordered dithering arranges dots in rigid square grid patterns that produce lower visual quality (visible grid artifacts), whereas non-ordered dithering distributes dots organically (resembling circular clusters) to produce a result much closer to the original image",
+      "Ordered dithering is used exclusively for 24-bit color displays, whereas non-ordered dithering is used only for 1-bit monochrome text",
+      "Both ordered and non-ordered dithering produce identical square grids with no difference in visual accuracy"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dithering is divided into Ordered Dithering and Non-ordered Dithering. Ordered dithering uses fixed square matrix patterns that leave noticeable grid artifacts and lower visual quality, whereas non-ordered dithering disperses dots naturally (approximating smooth circular shading) to achieve a visual appearance much closer to the original image."
+  },
+  {
+    "id": 76,
+    "slide": "Chapter 2: Ordered Dithering Rule",
+    "question": "In dithering, what is the rule for deciding whether to turn on a printer output dot at a specific matrix entry position?",
+    "options": [
+      "Turn on the output bit if the pixel's intensity level is equal to zero",
+      "Turn on the output bit if the pixel's intensity level is less than the dither matrix element at that position",
+      "Turn on the output bit if the pixel's intensity level is greater than the particular dither matrix element at that pixel position",
+      "Turn on all output bits whenever a 2 x 2 dither matrix is used, regardless of intensity"
+    ],
+    "correctIndex": 2,
+    "explanation": "Both ordered and non-ordered dithering apply the rule that if the pixel intensity level is greater than (>) the dither matrix entry at that position, the printer turns on the output dot."
+  },
+  {
+    "id": 77,
+    "slide": "Chapter 2: Non-ordered Dithering & Image Size",
+    "question": "When remapping 0..255 grayscale values into the range 0..4 for a 2 x 2 dither matrix, how many dots are printed for a pixel value of 0 versus 4, and what happens to image size when using a 4 x 4 matrix?",
+    "options": [
+      "0 prints all four dots and 4 prints nothing; a 4 x 4 matrix makes the image 4 times as large",
+      "0 prints nothing and 4 prints all four dots; replacing each pixel with a 4 x 4 array of dots makes the dithered image 16 times as large",
+      "0 prints two dots and 4 prints one dot; a 4 x 4 matrix reduces the image size by 16 times",
+      "Both 0 and 4 print four dots; a 4 x 4 matrix keeps the image size unchanged"
+    ],
+    "correctIndex": 1,
+    "explanation": "In a 2 x 2 matrix mapped to 0..4, a value of 0 prints no dots while 4 prints all four dots. Because each single pixel is replaced by an n x n matrix of dots, using a 4 x 4 array makes the resulting image 16 times as large."
+  },
+  {
+    "id": 78,
+    "slide": "Chapter 2: Color Image Types",
+    "question": "Into which two categories are Colored Images divided?",
+    "options": [
+      "Monochrome Image and Grayscale Image",
+      "Bitmap Image and Vector Image",
+      "RGB Image and Indexed Image",
+      "8-bit Image and 16-bit Image"
+    ],
+    "correctIndex": 2,
+    "explanation": "Colored images are divided into two types: RGB Image and Indexed Image."
+  },
+  {
+    "id": 79,
+    "slide": "Chapter 2: RGB Image (24-bit True-Color)",
+    "question": "How is a 24-bit Color Image (True-Color Image) structured in terms of bytes and matrices?",
+    "options": [
+      "Each pixel is represented by 1 byte referencing a single lookup table of 256 colors",
+      "Each pixel is represented by 3 bytes (Red, Green, and Blue), consisting of three M x N matrices (Red, Green, and Blue), each containing values between 0 and 255",
+      "Each pixel is represented by 24 bytes split across two M x N matrices",
+      "Each pixel is stored as a single bit across three separate monochrome matrices"
+    ],
+    "correctIndex": 1,
+    "explanation": "A 24-bit true-color image represents each pixel using three bytes (RGB), structured as three M x N matrices (Red, Green, and Blue) where each matrix stores values from 0 to 255."
+  },
+  {
+    "id": 80,
+    "slide": "Chapter 2: 24-bit & 32-bit Color Images",
+    "question": "How many possible combined colors does a 24-bit color image support, and why are many 24-bit images actually stored as 32-bit images?",
+    "options": [
+      "65,536 colors; the extra byte stores image resolution dimensions",
+      "256 colors; the extra byte stores the color lookup table index",
+      "16,777,216 (256 x 256 x 256) colors; the extra byte stores an alpha value representing special effect information such as transparency",
+      "16,777,216 colors; the extra byte stores a duplicate copy of the Red channel for error checking"
+    ],
+    "correctIndex": 2,
+    "explanation": "A 24-bit RGB image supports 256 x 256 x 256 = 16,777,216 possible combined colors. Many are stored as 32-bit images so the extra 8-bit byte can hold an alpha channel for special effects like transparency."
+  },
+  {
+    "id": 81,
+    "slide": "Chapter 2: Advantages and Disadvantages of Indexed Image",
+    "question": "What are the main advantages and the primary disadvantage of using an Indexed Color Image?",
+    "options": [
+      "Advantage: supports 16.7 million simultaneous colors; Disadvantage: requires massive RAM and storage space",
+      "Advantages: saves memory, storage space, and transmission time, reduced early hardware/RAM costs, and commonly supports compression schemes; Disadvantage: the limited set of simultaneous colors per image",
+      "Advantages: includes an 8-bit alpha channel for transparency; Disadvantage: cannot be compressed by any image file format",
+      "Advantage: requires no color lookup table; Disadvantage: takes longer to transmit over networks than 32-bit images"
+    ],
+    "correctIndex": 1,
+    "explanation": "Indexed color images save memory, storage space, and transmission time, lowered hardware/RAM costs on early PCs, and work well with file compression schemes, but their main disadvantage is having a limited set of simultaneous colors per image."
+  },
+  {
+    "id": 82,
+    "slide": "Chapter 3 (Slide 2): Multimedia Authoring",
+    "question": "What is multimedia authoring, and which tools are given as practical examples for editing still images and simple videos?",
+    "options": [
+      "Creating hardware graphics cards; Adobe Acrobat and Microsoft Excel",
+      "Creating multimedia productions (sometimes called 'movies' or 'presentations'); Adobe Photoshop for still images and Adobe Premiere for simple video editing",
+      "Compressing 24-bit color tables; Scilab and Windows Paint",
+      "Designing network protocols for streaming; Notepad++ and Audacity"
+    ],
+    "correctIndex": 1,
+    "explanation": "Multimedia authoring is the creation of multimedia productions (often called 'movies' or 'presentations'), with a primary focus on interactive applications, alongside practical editors like Adobe Photoshop (still images) and Adobe Premiere (simple video)."
+  },
+  {
+    "id": 83,
+    "slide": "Chapter 3 (Slide 3): Multimedia Presentation - Graphics Styles",
+    "question": "What are the recommended graphics and font guidelines for effective visual communication in a multimedia presentation?",
+    "options": [
+      "Use as many colors as possible with small 10-point fonts and at least 15 lines per screen",
+      "Avoid using too many colors (which can be distracting), use large fonts (18 to 36 points), and include no more than 6 to 8 lines per screen",
+      "Always pair bright yellow text on a cyan background with 12-point fonts",
+      "Use exclusively monochrome text with 20 lines per screen to maximize information density"
+    ],
+    "correctIndex": 1,
+    "explanation": "Human visual dynamics require avoiding excessive colors to prevent distraction, using large fonts between 18 and 36 points, and limiting text to no more than 6 to 8 lines per screen."
+  },
+  {
+    "id": 84,
+    "slide": "Chapter 3 (Slide 4): Color Contrast",
+    "question": "If a foreground font color is (R, G, B) = (200, 50, 100) in an 8-bit system (max = 255), how do you calculate a high-contrast background color, and what should you do if the foreground color is near the middle (e.g., (128, 127, 127))?",
+    "options": [
+      "Subtract each channel from 255 to get (55, 205, 155); if the color is in the middle, use pure black or white for the background",
+      "Divide each channel by 2 to get (100, 25, 50); if the color is in the middle, use gray (128, 128, 128)",
+      "Add 100 to each channel; if the color is in the middle, use the exact same RGB triple",
+      "Swap the Red and Blue channels to get (100, 50, 200); if the color is in the middle, use forest green"
+    ],
+    "correctIndex": 0,
+    "explanation": "A legible background color is found by subtracting the text color from the maximum value: (255 - 200, 255 - 50, 255 - 100) = (55, 205, 155) (or (1-R, 1-G, 1-B) when normalized to 1). When a color lies near the middle (like 128, 127, 127), subtracting from 255 produces a nearly identical gray, so pure black or pure white must be used instead."
+  },
+  {
+    "id": 85,
+    "slide": "Chapter 3 (Slides 4–5): Color Wheel & Contrast",
+    "question": "According to the color wheel and color contrast guidelines, which foreground/background combinations are noted as pleasing and opposite?",
+    "options": [
+      "Red foreground on a maroon background, or blue foreground on a navy background",
+      "Forest green foreground on a pink background, or mauve foreground on a green background (opposite colors on the color wheel, such as blue and red/yellow-red)",
+      "White foreground on a light yellow background",
+      "Dark gray foreground on a medium gray background"
+    ],
+    "correctIndex": 1,
+    "explanation": "Opposite colors on the color wheel equal (1-R, 1-G, 1-B) and provide strong contrast—such as forest green foreground on a pink background, mauve foreground on a green background, or contrasting blue text against a red/warm background."
+  },
+  {
+    "id": 86,
+    "slide": "Chapter 3 (Slide 6): Sprite Animation",
+    "question": "In sprite animation, what are the two components created from an original animation figure to overlay it onto a colored background B?",
+    "options": [
+      "A 24-bit color lookup table and a vector mesh",
+      "A 1-bit mask image M (black figure 0 on a white background 1) and an accompanying sprite image S (colored figure on a black background)",
+      "A grayscale histogram and a dither matrix",
+      "Two identical copies of the colored background B"
+    ],
+    "correctIndex": 1,
+    "explanation": "To composite an animation figure onto a background, you create a 1-bit mask M (where the figure shape is black/0 and the surrounding area is white/1) and an accompanying sprite image S (where the figure retains its colors against a black/0 background)."
+  },
+  {
+    "id": 87,
+    "slide": "Chapter 3 (Slides 7–9): Sprite Animation Bitwise Operations",
+    "question": "What is the exact sequence of bitwise logical operations used to overlay a sprite S onto a colored background B using mask M?",
+    "options": [
+      "First OR background B with mask M, then AND the result with sprite S",
+      "First AND background B with mask M (carving a black 0 silhouette into B), then OR that intermediate result (Result1) with sprite S to fill in the figure",
+      "First XOR sprite S with background B, then NOT the mask M",
+      "First AND sprite S with mask M, then SUBTRACT background B"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because the figure area in mask M is black (0) and the outer area is white (1), B AND M preserves the background outside the figure while turning every pixel inside the figure silhouette to 0 (black). Then Result1 OR S fills those 0 pixels with the colored sprite S without altering the surrounding background."
+  },
+  {
+    "id": 88,
+    "slide": "Chapter 3 (Slides 10–11): Video Transitions - Cut",
+    "question": "What is a Cut in video transitions?",
+    "options": [
+      "A gradual pixel-by-pixel color blend between two video clips",
+      "A geometric sweep that replaces pixels from left to right",
+      "An abrupt change of image contents formed by abutting two video frames consecutively (transitioning directly from one frame to a completely new frame); it is the simplest and most frequently used transition",
+      "A circular opening that reveals the second video underneath"
+    ],
+    "correctIndex": 2,
+    "explanation": "A cut is the simplest and most frequently used video transition, where two video frames are placed consecutively to create an abrupt, immediate change from one scene to a completely new frame."
+  },
+  {
+    "id": 89,
+    "slide": "Chapter 3 (Slides 12–13): Video Transitions - Wipe",
+    "question": "How does a Wipe transition work, and what are common examples of wipe patterns?",
+    "options": [
+      "It mixes the RGB values of both videos equally across the entire screen simultaneously",
+      "It is a smoother transition than a cut that replaces pixels in a region of the viewport with those from another video—such as left-to-right, right-to-left, vertical, horizontal, iris opening, or clock-hand sweep",
+      "It fades the first video completely to black before starting the second video",
+      "It randomly changes isolated pixels across the screen without any geometric order"
+    ],
+    "correctIndex": 1,
+    "explanation": "A wipe replaces pixels in a region of the viewport with pixels from the new video along a geometric boundary (e.g., left-to-right, right-to-left, vertical, horizontal, iris opening, or clock sweep)."
+  },
+  {
+    "id": 90,
+    "slide": "Chapter 3 (Slide 14): Video Transitions - Dissolve",
+    "question": "How does a Dissolve video transition work, and what are its two main classifications?",
+    "options": [
+      "It abruptly switches frames without blending; classified as Cut and Wipe",
+      "It replaces every pixel with a mixture over time of the two videos, gradually replacing the first by the second; classified as Cross Dissolve and Dither Dissolve",
+      "It slides the first video off-screen while pushing the second video in; classified as Slide and Push",
+      "It converts both videos into 1-bit monochrome masks; classified as Ordered and Non-ordered"
+    ],
+    "correctIndex": 1,
+    "explanation": "A dissolve blends both videos together over time so the first gradually gives way to the second, and it is classified into two types: Cross Dissolve and Dither Dissolve."
+  },
+  {
+    "id": 91,
+    "slide": "Chapter 3 (Slides 15–16): Type I - Cross Dissolve",
+    "question": "In a Type I: Cross Dissolve, what is the formula for the output color D at time t, and what are fade-out and fade-in?",
+    "options": [
+      "D = (1 - a(t))A + a(t)B, where a(t) = k * t (with k * tmax = 1); fade-out and fade-in are special cases where video A or video B is solid black (or white)",
+      "D = A AND B; fade-out and fade-in are special cases of a geometric wipe",
+      "D = a(t)A - (1 - a(t))B; fade-out and fade-in occur only when t = 0",
+      "D = (A + B) / 2 for all values of t; fade-out and fade-in are types of dither dissolves"
+    ],
+    "correctIndex": 0,
+    "explanation": "In a cross dissolve, every pixel changes gradually according to D = (1 - a(t))A + a(t)B. Fade-out and fade-in are special cases of cross dissolve in which either the target video B or source video A is black (or white)."
+  },
+  {
+    "id": 92,
+    "slide": "Chapter 3 (Slides 17–18): Cross Dissolve Calculation",
+    "question": "In a Cross Dissolve where RL(Img1) = 200 and RR(Img2) = 0, what is the output pixel value Out at the midpoint t / tmax = 0.5 versus at the end t = tmax (where a(t) = 1)?",
+    "options": [
+      "At t/tmax = 0.5, Out = 200; at t = tmax, Out = 100",
+      "At t/tmax = 0.5, Out = 100; at t = tmax, Out = 0",
+      "At t/tmax = 0.5, Out = 0; at t = tmax, Out = 200",
+      "At t/tmax = 0.5, Out = 50; at t = tmax, Out = 150"
+    ],
+    "correctIndex": 1,
+    "explanation": "Using D = (1 - a(t))A + a(t)B: at a(t) = 0.5, Out = (0.5)(200) + (0.5)(0) = 100. At t = tmax (a(t) = 1), Out = (0)(200) + (1)(0) = 0."
+  },
+  {
+    "id": 93,
+    "slide": "Chapter 3 (Slides 19–21): Cross Dissolve vs. Dither Dissolve",
+    "question": "What is the fundamental difference between Type I: Cross Dissolve and Type II: Dither Dissolve?",
+    "options": [
+      "Cross dissolve changes pixels abruptly one by one using a random matrix, whereas dither dissolve blends every pixel's color values smoothly",
+      "Cross dissolve blends every pixel's color gradually over time, whereas in dither dissolve increasingly more pixels in video A abruptly switch to video B (determined by a(t) and a random matrix)",
+      "Cross dissolve works only on grayscale images, whereas dither dissolve works only on 24-bit RGB images",
+      "Cross dissolve requires a geometric boundary, whereas dither dissolve is an instant cut"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unlike cross dissolve (which smoothly averages pixel colors), dither dissolve switches individual pixels abruptly from video A to video B as a(t) increases, typically guided by a random matrix."
+  },
+  {
+    "id": 94,
+    "slide": "Chapter 3 (Slide 22): Dither Dissolve & Wipes",
+    "question": "How are Wipes conceptually related to Dither Dissolve?",
+    "options": [
+      "Wipes are a completely unrelated category that never replaces pixels",
+      "Wipes are special forms of dither dissolve in which the pixels changing abruptly from video A to video B follow a particular geometric pattern (rather than a random pattern)",
+      "Wipes are special forms of cross dissolve where a(t) is always constant",
+      "Wipes are 1-bit masks used exclusively in sprite animation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wipes are special forms of dither dissolve where pixels still switch from video A to video B, but instead of changing randomly, they follow a specific geometric pattern."
+  },
+  {
+    "id": 95,
+    "slide": "Chapter 3 (Slides 23–24): Slide (Push) Transition vs. Wipe",
+    "question": "How does a Slide (or Push) transition differ from a standard Wipe?",
+    "options": [
+      "In a slide transition, video frames are held stationary while pixels are overwritten in place; in a wipe, the frames move across the screen",
+      "Unlike a wipe (where video frames are held stationary in place), a slide transition progressively moves one video frame into the viewport while pushing the other video frame out",
+      "A slide transition blends pixel colors using a(t), whereas a wipe cuts abruptly at t = 0",
+      "A slide transition works only vertically, whereas a wipe works only horizontally"
+    ],
+    "correctIndex": 1,
+    "explanation": "In a standard wipe, both video frames remain stationary and the boundary reveals the new video in place; in a slide (or push) transition, the frames themselves move progressively into and out of the viewport."
   }
 ]
